@@ -1,0 +1,10 @@
+# Goal
+string ssid
+string password
+---
+# Result
+bool success
+string message
+---
+# Feedback
+string status

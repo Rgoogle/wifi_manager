@@ -1,0 +1,8 @@
+# Goal
+bool start
+---
+# Result
+WifiNetwork[] networks
+---
+# Feedback
+WifiNetwork found_network
